@@ -155,18 +155,20 @@ Avinash Kumar
 **Project:** Insurance Data Analysis & Exploratory Data Analysis
 
 
-## Project Visualizations
-The following visualizations show the distribution
-of different variables in the insurance dataset.
-### BMI and Claim chart
-![bmi and claim chart](files/bmi_vs_claim.png)
+## 📊 Project Visualizations
 
-### claim and density chart
-![claim and density chart](files/claim_vs_density.png)
+The following visualizations highlight important patterns,
+distributions, and relationships found during the analysis.
 
-### Data understanding
-![data understanding](files/head_tail.png)
+### 1. BMI vs Claim
+![BMI vs Claim](./files/bmi_vs_claim.png)
 
-### Outliers finding
-![Outliers finding](files/outliers.png)
+### 2. Claim Distribution
+![Claim Distribution](./files/claim_vs_density.png)
+
+### 3. Dataset Overview
+![Dataset Overview](./files/head_tail.png)
+
+### 4. Outlier Detection
+![Outlier Detection](./files/outliers.png)
 

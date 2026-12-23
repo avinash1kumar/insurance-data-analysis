@@ -158,9 +158,15 @@ Avinash Kumar
 ## Project Visualizations
 The following visualizations show the distribution
 of different variables in the insurance dataset.
-
+### BMI and Claim chart
 ![bmi and claim chart](files/bmi_vs_claim.png)
+
+### claim and density chart
 ![claim and density chart](files/claim_vs_density.png)
+
+### Data understanding
 ![data understanding](files/head_tail.png)
+
+### Outliers finding
 ![Outliers finding](files/outliers.png)
 

@@ -159,8 +159,8 @@ Avinash Kumar
 The following visualizations show the distribution
 of different variables in the insurance dataset.
 
-! [bmi and claim chart](files/bmi_vs_claim.png)
-! [claim and density chart](files/claim_vs_density.png)
-! [data understanding](files/head_tail.png)
-! [Outliers finding](files/outliers.png)
+![bmi and claim chart](files/bmi_vs_claim.png)
+![claim and density chart](files/claim_vs_density.png)
+![data understanding](files/head_tail.png)
+![Outliers finding](files/outliers.png)
 ```

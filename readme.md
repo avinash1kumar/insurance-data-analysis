@@ -125,7 +125,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-5. Open `Insurance_EDA_Reference_Final.ipynb` and run the cells.
+5. Open `Insurance_EDA.ipynb` and run the cells.
 
 Make sure the dataset is available at the file path specified in the notebook.
 
@@ -135,7 +135,7 @@ Make sure the dataset is available at the file path specified in the notebook.
 insurance-data-analysis/
 ├── files/
 │   └── insurance_data.csv
-├── Insurance_EDA_Reference_Final.ipynb
+├── Insurance_EDA.ipynb
 ├── requirements.txt
 └── README.md
 ```

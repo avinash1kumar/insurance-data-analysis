@@ -1,5 +1,9 @@
 # Health Insurance Data Analysis & Interactive Dashboard
 
+## 🚀 Live Dashboard
+
+[**Click here to view the Interactive Dashboard**](https://insurance-data-analysis-m5vctpdyfxopuskdvpiywp.streamlit.app/)
+
 ## 📌 Project Overview
 
 This project focuses on analysing health insurance data to identify patterns and relationships between customer demographics, health conditions, smoking habits, and insurance claim amounts.
@@ -125,12 +129,15 @@ The project includes an interactive dashboard developed using Streamlit and Plot
 ### Dashboard Screenshots
 
 #### 1. Overview
+
 ![Home Page](files/home_page.png)
 
 #### 2. Customer Analysis
+
 ![Customer Analysis](files/customer_analysis.png)
 
 #### 3. Health Analysis
+
 ![Health Analysis](files/health_analysis.png)
 
 ## ⚙️ Installation and Setup

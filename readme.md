@@ -124,17 +124,14 @@ The project includes an interactive dashboard developed using Streamlit and Plot
 
 ### Dashboard Screenshots
 
-#### 1. Exploratory Data Analysis
+#### 1. Overview
+![Home Page](files/home_page.png)
 
-![BMI vs Claim](./files/bmi_vs_claim.png)
+#### 2. Customer Analysis
+![Customer Analysis](files/customer_analysis.png)
 
-![Claim Distribution](./files/claim_vs_density.png)
-
-![Outlier Analysis](./files/outliers.png)
-
-#### 2. Dataset Overview
-
-![Dataset Overview](./files/head_tail.png)
+#### 3. Health Analysis
+![Health Analysis](files/health_analysis.png)
 
 ## ⚙️ Installation and Setup
 
